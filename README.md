@@ -3,7 +3,7 @@
 
 # Hi there, I'm Karan Devda 👋
 
-### 2026 Graduate AIML Engineering Student | Full-Stack Developer | Software Developer Intern
+### 2026 Graduate AIML Engineering Student | Full-Stack Developer | Software Developer 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karandevda26014@gmail.com)
@@ -15,7 +15,7 @@
 
 ## 📌 About Me
 
-I'm a final-year **B.Tech Computer Science (AIML)** student at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
+I'm a **B.Tech Computer Science (AIML)** graduate from Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
 
 - 🔭 Currently learning, building and maintaining production **REST APIs**.
 - 🌱 Sharpening my skills in **System Design** and scalable backend architecture
