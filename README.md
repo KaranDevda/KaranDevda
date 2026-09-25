@@ -15,9 +15,9 @@
 
 ## 📌 About Me
 
-I'm a final-year **B.Tech Computer Science (AIML)** student at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore, currently working as a **Software Developer Intern**. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
+I'm a final-year **B.Tech Computer Science (AIML)** student at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
 
-- 🔭 Currently working as a **Software Developer Intern**, building and maintaining production REST APIs
+- 🔭 Currently learning, building and maintaining production **REST APIs**.
 - 🌱 Sharpening my skills in **System Design** and scalable backend architecture
 - 💬 Ask me about **Full-Stack Development**, **REST APIs**, or **React/Node.js**
 - 📍 Based in Indore, Madhya Pradesh, India
