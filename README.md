@@ -3,7 +3,7 @@
 
 # Hi there, I'm Karan Devda 👋
 
-### Final-Year AIML Engineering Student | Full-Stack Developer | Software Developer Intern
+### 2026 Graduate AIML Engineering Student | Full-Stack Developer | Software Developer Intern
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karandevda26014@gmail.com)
@@ -53,16 +53,6 @@ I'm a final-year **B.Tech Computer Science (AIML)** student at Shri Vaishnav Vid
 ![REST API](https://img.shields.io/badge/REST_API_Development-005571?style=flat-square&logo=fastapi&logoColor=white)
 ![System Design](https://img.shields.io/badge/System_Design-4B5563?style=flat-square)
 ![Full-Stack](https://img.shields.io/badge/Full--Stack_Development-2563EB?style=flat-square)
-
----
-
-## 💼 Experience
-
-**Software Developer Intern** · Prasanj Tech Pvt. Ltd. · *Oct 2025 – Present*
-- Engineered and maintained 15+ REST APIs using a Python/Flask/PostgreSQL stack, improving backend workflow automation across multiple application modules
-- Integrated backend services with frontend systems and third-party APIs, supporting real-time data sync for 1,000+ user transactions
-- Optimized database queries and business logic, reducing average API response time by ~35% under concurrent load
-- Assisted in deployment, debugging, and monitoring of 5+ production features using Git, GitHub, Docker, Postman, and CI/CD workflows
 
 ---
 
