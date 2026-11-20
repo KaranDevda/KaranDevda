@@ -17,10 +17,10 @@
 
 I'm a **B.Tech Computer Science (AIML)** graduate from Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
 
-- 🔭 Currently learning, building and maintaining production **REST APIs**.
-- 🌱 Sharpening my skills in **System Design** and scalable backend architecture
-- 💬 Ask me about **Full-Stack Development**, **REST APIs**, or **React/Node.js**
-- 📍 Based in Indore, Madhya Pradesh, India
+🔭 Currently learning, building and maintaining production **REST APIs**.
+🌱 Sharpening my skills in **System Design** and scalable backend architecture
+💬 Ask me about **Full-Stack Development**, **REST APIs**, or **React/Node.js**
+📍 Based in Indore, Madhya Pradesh, India
 
 ---
 
