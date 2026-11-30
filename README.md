@@ -1,113 +1,31 @@
-<div align="center">
-<img src="./cropped_circle_image.png" width="150" height="150" style="border-radius:50%;" alt="Karan Devda" />
+<div align="center"> <img src="./assets/header.svg" width="100%" alt="Karan Devda, voice AI and full-stack engineer" /> </div> <p align="center"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-1B2146?style=for-the-badge&logo=linkedin&logoColor=3DD9C1" alt="LinkedIn" /></a> <a href="mailto:karandevda26014@gmail.com"><img src="https://img.shields.io/badge/Email-1B2146?style=for-the-badge&logo=gmail&logoColor=FFB547" alt="Email" /></a> <a href="https://github.com/KaranDevda?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1B2146?style=for-the-badge&logo=github&logoColor=FF5C8A" alt="Repositories" /></a> </p>
+About me
 
-# Hi there, I'm Karan Devda 👋
+I'm a Full Stack Engineer Intern at Bizfy Labs, where I build a voice AI and call-intelligence platform: AI agents that answer real phone calls, plus the CRM, dialer and mobile app around them. I graduated in 2026 with a B.Tech in Computer Science (AI & ML) from Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore.
 
-### 2026 Graduate AIML Engineering Student | Full-Stack Developer | Software Developer 
+I care about speed you can feel on a call, systems that keep each customer's data separate, and numbers measured rather than guessed. I'm now going deeper into retrieval, fine-tuning and LLM evaluation, and I'm looking for AI / ML engineering roles.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karandevda26014@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KaranDevda)
+<div align="center"> <img src="./assets/pipeline.svg" width="100%" alt="Voice AI pipeline: caller audio to streaming speech-to-text, an LLM, and streaming text-to-speech, with barge-in and human handoff" /> </div>
 
-</div>
+Behind the agent is a 20+ table multi-tenant PostgreSQL backend with six-role access control, row-level security, two-factor login and an append-only audit log, tested to prove one company can never see another's data.
 
----
+Projects
+Project	What it does	Built with
+BankSaathi (in progress)	Answers Indian banking questions in English, Hindi and Hinglish from official RBI documents, with a citation on every answer and a measured evaluation set	Python, FastAPI, PostgreSQL + pgvector, Claude API, Next.js
+Samjho (in progress)	A small open model fine-tuned on a laptop to understand what a caller wants, compared with large API models on accuracy, speed and cost	Python, MLX, LoRA, scikit-learn
+Zerodha Clone	A trading platform clone with watchlist, order placement, holdings, positions and funds	React, Node.js, Express, MongoDB
+Colorize AI	Turns black-and-white photos into colour using a pretrained deep-learning model through OpenCV	Python, OpenCV, NumPy, Caffe
+<div align="center"> <img src="./assets/stack.svg" width="100%" alt="Languages, frameworks and tools Karan works with" /> </div>
+GitHub activity
+<div align="center"> <img src="https://github-readme-stats-fast.vercel.app/api?username=KaranDevda&show_icons=true&hide_border=true&bg_color=141936&title_color=ECEEF8&text_color=C6CBE8&icon_color=FFB547&border_radius=16" alt="GitHub stats" width="49%" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KaranDevda&layout=compact&hide_border=true&bg_color=141936&title_color=ECEEF8&text_color=C6CBE8&border_radius=16" alt="Top languages" width="49%" /> <br/><br/> <img src="https://streak-stats.demolab.com/?user=KaranDevda&hide_border=true&background=141936&ring=FFB547&fire=FF5C8A&currStreakLabel=3DD9C1&sideLabels=C6CBE8&currStreakNum=ECEEF8&sideNums=ECEEF8&dates=9AA2CA&stroke=2C3466&border_radius=16" alt="GitHub streak" width="100%" /> </div>
+Education and certifications
 
-## 📌 About Me
+B.Tech in Computer Science (AI & ML), Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. July 2022 to June 2026, CGPA 7.8.
 
-I'm a **B.Tech Computer Science (AIML)** graduate from Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I build full-stack web applications, REST APIs, and backend systems, with a strong focus on clean architecture, scalability, and performance.
+McKinsey Forward Learning Program, McKinsey & Company
+Data Visualisation for Business Insights, Tata virtual internship (Feb 2025)
+Entrepreneurship Essentials, NPTEL, IIT Kharagpur (Apr 2024)
 
-- 🔭 Currently learning, building and maintaining production **REST APIs**.
-- 🌱 Sharpening my skills in **System Design** and scalable backend architecture
-- 💬 Ask me about **Full-Stack Development**, **REST APIs**, or **React/Node.js**
-- 📍 Based in Indore, Madhya Pradesh, India
+Outside engineering, I built and ran an e-commerce business that reached ₹30,000+ in monthly revenue.
 
----
-
-## 🛠️ Tech Stack
-
-**Languages**  
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-
-**Database**  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Tools & Practices**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API_Development-005571?style=flat-square&logo=fastapi&logoColor=white)
-![System Design](https://img.shields.io/badge/System_Design-4B5563?style=flat-square)
-![Full-Stack](https://img.shields.io/badge/Full--Stack_Development-2563EB?style=flat-square)
-
----
-
-## 🚀 Featured Projects
-
-### 📈 [Zerodha Clone](https://github.com/KaranDevda/Zerodha-Clone)
-A full-stack stock trading platform clone replicating core dashboard features, portfolio management, interactive charts, and user trade workflows.
-`React` `Node.js` `Express.js` `MongoDB`
-
-### 🎨 [Colorize AI](https://github.com/KaranDevda/Colorize-AI)
-An image colorization system that transforms grayscale images into realistic colored outputs using preprocessing techniques like normalization, resizing, contrast enhancement, and noise reduction ahead of model inference.
-`Python` `OpenCV` `NumPy`
-
-### 🎮 [Simon Says Game](https://github.com/KaranDevda/Simon-Says-Game)
-An interactive memory-based browser game built with JavaScript, focused on clean UI logic and responsive interaction handling.
-`JavaScript` `HTML5` `CSS3`
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=KaranDevda&show_icons=true&theme=tokyonight&hide_border=true" alt="Karan Devda's GitHub Stats" width="49%" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KaranDevda&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranDevda&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
-
-</div>
-
-## 🎓 Education
-
-**B.Tech in Computer Science (AIML)**  
-Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore · Jul 2022 – Jun 2026 · CGPA: 7.8
-
----
-
-## 📜 Certifications
-
-- McKinsey Forward Learning Program — McKinsey & Company
-- Data Visualisation for Business Insights — Tata Virtual Internship (Feb 2025)
-- NPTEL Entrepreneurship Essentials — IIT Kharagpur (Apr 2024)
-
----
-
-## 🏆 Achievements
-
-- Built and managed an e-commerce business generating ₹30,000+ in monthly revenue through online product sales
-
----
-
-<div align="center">
-
-📫 **Let's connect:** [karandevda26014@gmail.com](mailto:karandevda26014@gmail.com) · Indore, Madhya Pradesh, India
-
-</div>
+<p align="center"> Open to AI / ML engineering roles. Reach me at <a href="mailto:karandevda26014@gmail.com">karandevda26014@gmail.com</a>. </p>
