@@ -12,12 +12,7 @@ Behind the agent is a 20+ table multi-tenant PostgreSQL backend with six-role ac
 
 
 ## Projects
-| Project | What it does | Built with |
-|---|---|---|
-| BankSaathi (in progress) | Answers Indian banking questions in English, Hindi and Hinglish from official RBI documents, with a citation on every answer and a measured evaluation set | Python, FastAPI, PostgreSQL + pgvector, Claude API, Next.js |
-| Samjho (in progress) | A small open model fine-tuned on a laptop to understand what a caller wants, compared with large API models on accuracy, speed and cost | Python, MLX, LoRA, scikit-learn |
-| Zerodha Clone | A trading platform clone with watchlist, order placement, holdings, positions and funds | React, Node.js, Express, MongoDB |
-| Colorize AI | Turns black-and-white photos into colour using a pretrained deep-learning model through OpenCV | Python, OpenCV, NumPy, Caffe |
+<div align="center"> <a href="https://github.com/KaranDevda?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Projects: BankSaathi (Indian banking Q&A from RBI documents, in progress), Samjho (small fine-tuned intent model, in progress), Zerodha Clone (trading platform) and Colorize AI (photo colourisation)" /></a> </div>
 
 <div align="center"> <img src="./assets/stack.svg" width="100%" alt="Languages, frameworks and tools Karan works with" /> </div>
 
