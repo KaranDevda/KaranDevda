@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:700;text-anchor:middle}
+.b{fill:#171c4d;stroke-width:2.5}
+.f{stroke:#8f95e8;stroke-width:2.5;stroke-dasharray:8 7;fill:none;animation:d 1s linear infinite}
+@keyframes d{to{stroke-dashoffset:-30}}
+.p{animation:g 5s infinite}
+@keyframes g{0%,18%,100%{filter:none}6%{filter:drop-shadow(0 0 10px currentColor)}}
+.foot{font-size:15px;font-weight:400;fill:#cfd3f5}
+.bar{animation:bi 2.5s ease-in-out infinite}
+@keyframes bi{0%,100%{opacity:.35}50%{opacity:1}}
+</style>
+<rect width="1000" height="250" rx="22" fill="#0f1236"/>
+<path id="r" d="M170 105 H236 M410 105 H470 M650 105 H710 M890 105 H930" class="f"/>
+<g class="p" style="color:#7b8cff"><rect class="b" x="30" y="65" width="150" height="80" rx="16" stroke="#38d9c0"/><text x="105" y="112" fill="#fff">Caller audio</text></g>
+<g class="p" style="color:#38d9c0;animation-delay:1s"><rect class="b" x="245" y="65" width="170" height="80" rx="16" stroke="#38d9c0"/><text x="330" y="112" fill="#38d9c0">Streaming STT</text></g>
+<g class="p" style="color:#f0a94b;animation-delay:2s"><rect class="b" x="470" y="65" width="180" height="80" rx="16" stroke="#f0a94b"/><text x="560" y="112" fill="#f0a94b">LLM</text></g>
+<g class="p" style="color:#ef5b8a;animation-delay:3s"><rect class="b" x="715" y="65" width="175" height="80" rx="16" stroke="#ef5b8a"/><text x="802" y="112" fill="#ef5b8a">Streaming TTS</text></g>
+<text x="950" y="112" fill="#fff" style="font-size:16px;font-weight:400">Caller</text>
+<circle r="8" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M30 105 H950" keyTimes="0;1" keyPoints="0;1" calcMode="linear"/></circle>
+<circle r="14" fill="#fff" opacity=".15"><animateMotion dur="5s" repeatCount="indefinite" path="M30 105 H950"/></circle>
+<path d="M802 150 Q560 230 330 150" fill="none" stroke="#ef5b8a" stroke-width="2" stroke-dasharray="5 6" class="bar"/>
+<text x="560" y="212" class="foot">Barge-in (interrupt mid-sentence) · Human handoff</text>
+</svg>

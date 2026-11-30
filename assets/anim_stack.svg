@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#e6e8ff}
+.m{animation:s 28s linear infinite}@keyframes s{to{transform:translateX(-1200px)}}</style>
+<defs><clipPath id="c"><rect width="1000" height="90" rx="22"/></clipPath>
+<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0f1236"/><stop offset=".08" stop-color="#0f1236" stop-opacity="0"/><stop offset=".92" stop-color="#0f1236" stop-opacity="0"/><stop offset="1" stop-color="#0f1236"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="1000" height="90" fill="#0f1236"/>
+<g class="m" id="row">
+<g id="set">
+<rect x="20" y="24" width="120" height="42" rx="21" fill="#1b2160"/><text x="80" y="51" text-anchor="middle">Voice AI</text>
+<rect x="160" y="24" width="110" height="42" rx="21" fill="#17413f"/><text x="215" y="51" text-anchor="middle">Python</text>
+<rect x="290" y="24" width="120" height="42" rx="21" fill="#4a3a1a"/><text x="350" y="51" text-anchor="middle">FastAPI</text>
+<rect x="430" y="24" width="150" height="42" rx="21" fill="#4d1d37"/><text x="505" y="51" text-anchor="middle">PostgreSQL</text>
+<rect x="600" y="24" width="150" height="42" rx="21" fill="#1b2160"/><text x="675" y="51" text-anchor="middle">MLX · LoRA</text>
+<rect x="770" y="24" width="150" height="42" rx="21" fill="#17413f"/><text x="845" y="51" text-anchor="middle">LLM Evals</text>
+<rect x="940" y="24" width="120" height="42" rx="21" fill="#4a3a1a"/><text x="1000" y="51" text-anchor="middle">Retrieval</text>
+<rect x="1080" y="24" width="120" height="42" rx="21" fill="#4d1d37"/><text x="1140" y="51" text-anchor="middle">Mobile</text>
+</g>
+<use href="#set" x="1200"/>
+</g>
+<rect width="1000" height="90" fill="url(#f)"/></g>
+</svg>

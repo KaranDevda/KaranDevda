@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6e8ff}
+.h{font-size:30px;font-weight:700;fill:#fff}
+.l{font-size:17.5px;opacity:0;animation:in .8s forwards}
+.k{fill:#38d9c0;font-weight:600}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+</style>
+<rect width="1000" height="260" rx="22" fill="#12163b"/>
+<rect x="40" y="62" width="0" height="3" rx="2" fill="#38d9c0"><animate attributeName="width" from="0" to="130" dur="1s" fill="freeze"/></rect>
+<text x="40" y="48" class="h">About me</text>
+<text x="40" y="100" class="l" style="animation-delay:.4s">Full Stack Engineer Intern at <tspan class="k">Bizfy Labs</tspan>, building a voice AI and call-intelligence platform:</text>
+<text x="40" y="128" class="l" style="animation-delay:.9s">AI agents that answer real phone calls, plus the CRM, dialer and mobile app around them.</text>
+<text x="40" y="156" class="l" style="animation-delay:1.4s">B.Tech Computer Science (AI &amp; ML), 2026 · Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore.</text>
+<text x="40" y="202" class="l" style="animation-delay:2s">I care about <tspan class="k">speed you can feel on a call</tspan>, systems that keep each customer's data separate,</text>
+<text x="40" y="230" class="l" style="animation-delay:2.5s">and <tspan class="k">numbers measured rather than guessed</tspan>. Now going deeper into retrieval, fine-tuning and LLM evaluation.</text>
+</svg>

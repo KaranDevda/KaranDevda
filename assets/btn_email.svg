@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 46" width="170" height="46">
+<style>text{font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;letter-spacing:2px;fill:#fff;text-anchor:middle}
+.r{animation:p 2.4s ease-in-out infinite}@keyframes p{0%,100%{stroke-opacity:.2}50%{stroke-opacity:1}}</style>
+<rect x="1" y="1" width="168" height="44" rx="8" fill="#171c4d"/><rect class="r" x="1.5" y="1.5" width="167" height="43" rx="8" fill="none" stroke="#ef5b8a" stroke-width="2"/>
+<text x="85" y="28">EMAIL</text></svg>
