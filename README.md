@@ -9,7 +9,7 @@
 <img src="./assets/anim_about.svg" width="100%" alt="About me" />
 <img src="./assets/anim_pipeline.svg" width="100%" alt="Voice AI pipeline: caller audio to streaming speech-to-text, an LLM, and streaming text-to-speech, with barge-in and human handoff" />
 <img src="./assets/anim_samjho.svg" width="100%" alt="Samjho results: fine-tuned model reaches 0.901 intent macro-F1" />
-<a href="https://github.com/KaranDevda?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Projects: BankSaathi, Samjho, Zerodha Clone and Colorize AI" /></a>
+<a href="https://github.com/KaranDevda?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Projects: BankSaathi, Samjho, CallSense and Colorize AI" /></a>
 <img src="./assets/anim_stack.svg" width="100%" alt="Skills" />
 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=KaranDevda&show_icons=true&hide_border=true&bg_color=141936&title_color=ECEEF8&text_color=C6CBE8&icon_color=FFB547&border_radius=16" alt="GitHub stats" width="49%" />
