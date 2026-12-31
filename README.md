@@ -2,7 +2,7 @@
 
 <img src="./assets/anim_hero.svg" width="100%" alt="Karan Devda, voice AI and full-stack engineer" />
 
-<a href="https://www.linkedin.com/in/karan-devda-6a1b2c/"><img src="./assets/btn_linkedin.svg" alt="LinkedIn" height="46" /></a>
+<a href="https://www.linkedin.com/in/karandevda/"><img src="./assets/btn_linkedin.svg" alt="LinkedIn" height="46" /></a>
 <a href="mailto:karandevda26014@gmail.com"><img src="./assets/btn_email.svg" alt="Email" height="46" /></a>
 <a href="https://github.com/KaranDevda?tab=repositories"><img src="./assets/btn_repos.svg" alt="Repositories" height="46" /></a>
 
