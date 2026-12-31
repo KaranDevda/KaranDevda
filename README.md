@@ -110,11 +110,11 @@
 
 ## GitHub activity
 
-<img src="assets/activity/skyline.svg" width="100%" alt="A 3D skyline of my GitHub contributions over the last year">
+<img src="https://raw.githubusercontent.com/KaranDevda/KaranDevda/output/skyline.svg" width="100%" alt="A 3D skyline of my GitHub contributions over the last year">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
-  <img src="assets/activity/snake.svg" width="100%" alt="A snake moving through my contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaranDevda/KaranDevda/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/KaranDevda/KaranDevda/output/snake.svg" width="100%" alt="A snake moving through my contribution graph">
 </picture>
 
 ## Connect
