@@ -1,134 +1,124 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Karan Devda. AI Engineer, Voice AI, Real-Time Conversational Systems. A timeline of one voice turn: the caller asks, the agent answers, the caller cuts in and the agent stops.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Karan Devda. AI Engineer, Voice AI Engineer, Conversational AI Builder, Real-Time AI Systems. A glass orb with a voice at its centre, inside a slowly turning network.">
 </picture>
 
-**I build voice agents that listen, act and stop talking when you interrupt them.** I work on conversational AI at Bizfy Labs in Indore, India. My own projects cover the whole voice loop, from speech recognition and language models to the backend rules that decide what an agent is allowed to do, in English, Hindi and Hinglish.
+## About me
 
-[LinkedIn](https://www.linkedin.com/in/karandevda/) &nbsp;·&nbsp; [Email](mailto:karandevda26014@gmail.com) &nbsp;·&nbsp; [All repositories](https://github.com/KaranDevda?tab=repositories)
+**I build voice agents that listen, act, and stop talking when you interrupt them.** I work on conversational AI at Bizfy Labs in Indore, India. My own projects cover the full voice loop in English, Hindi and Hinglish, from speech recognition to the backend rules that decide what an agent may do.
 
-## What I build
+[**Projects**](#featured-projects) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/karandevda/) &nbsp;·&nbsp; [**Email**](mailto:karandevda26014@gmail.com)
+
+## Engineering focus
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>Voice AI and conversational systems</b><br>Streaming speech in and out, turn taking, interruption handling and wake words.</td>
-    <td width="50%" valign="top"><b>LLM applications and RAG</b><br>Hybrid search with checked citations, multi-agent workflows and fine-tuned small models.</td>
+    <td width="50%" valign="top"><img src="assets/icons/focus-voice.svg" width="112" alt=""><br><b>Voice AI</b><br>Streaming speech, turn taking, wake words and interruptions.</td>
+    <td width="50%" valign="top"><img src="assets/icons/focus-llm.svg" width="112" alt=""><br><b>Language models</b><br>Agents, retrieval with checked citations, and fine-tuned small models.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b>Backend and API engineering</b><br>FastAPI and Flask services, WebSockets, PostgreSQL, and approval checks that live in code.</td>
-    <td width="50%" valign="top"><b>AI-powered products</b><br>React and Next.js interfaces that show what the AI did, why, and how long it took.</td>
+    <td width="50%" valign="top"><img src="assets/icons/focus-backend.svg" width="112" alt=""><br><b>Backend systems</b><br>Async Python services, WebSockets, and safety rules that live in code.</td>
+    <td width="50%" valign="top"><img src="assets/icons/focus-product.svg" width="112" alt=""><br><b>AI products</b><br>Interfaces that show what the AI did, and why.</td>
   </tr>
 </table>
 
+## Voice AI architecture
+
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/voice-ai-architecture-mobile.svg">
+  <img src="assets/voice-ai-architecture.svg" width="100%" alt="One turn of a conversation. You speak, then audio streaming, voice activity detection, speech to text, language model, text to speech and audio output. A barge-in path runs from voice activity detection straight to audio output.">
+</picture>
+
+**Built and working:** all six stages, in [AURA](https://github.com/KaranDevda/Aura) and [G1 Robot Voice](https://github.com/KaranDevda/g1robot-voice), including barge-in: speak over the agent and it stops to listen. On open laptop speakers, G1 still stops itself at times. **Still exploring:** the dashed items.
+
 ## Featured projects
 
-### [AURA Voice Studio](https://github.com/KaranDevda/Aura)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/Aura"><img src="assets/projects/aura.svg" width="100%" alt="AURA: a voice orb hears a request to cancel an order. Identity, eligibility and a clear yes are checked first."></a>
+      <h3><a href="https://github.com/KaranDevda/Aura">AURA Voice Studio</a></h3>
+      <p>Build, test and run voice agents for customer support. The backend decides when an order may change, not the model.</p>
+      <p><b>Silent 110 to 140 ms</b> after you interrupt (3 timed), with 221 automated tests.</p>
+      <p><code>FastAPI</code> <code>WebSockets</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/KaranDevda/Aura#see-it-work">Watch a recorded call</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/g1robot-voice"><img src="assets/projects/g1-robot-voice.svg" width="100%" alt="G1 Robot Voice: a friendly robot that answers to Hey G1, offline, in English and Hindi."></a>
+      <h3><a href="https://github.com/KaranDevda/g1robot-voice">G1 Robot Voice</a></h3>
+      <p>An offline voice assistant for a robot, with a wake word, fixed safety rules and a local language model.</p>
+      <p><b>0.75 to 0.8 s</b> median to the first word in English, live on a MacBook. Not yet run on the robot's hardware.</p>
+      <p><code>whisper.cpp</code> <code>llama.cpp</code> <code>Silero VAD</code> <code>Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/CallSense"><img src="assets/projects/callsense.svg" width="100%" alt="CallSense: agents extract, check and summarise a finished call, then a person approves the follow-up."></a>
+      <h3><a href="https://github.com/KaranDevda/CallSense">CallSense</a></h3>
+      <p>Agents turn a finished support call into a summary, compliance flags and follow-ups.</p>
+      <p><b>Nothing changes without approval.</b> The tool server checks it again on every write. Accuracy is not measured yet.</p>
+      <p><code>LangGraph</code> <code>MCP</code> <code>PostgreSQL</code> <code>Next.js</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/banksaathi"><img src="assets/projects/banksaathi.svg" width="100%" alt="BankSaathi: a Hinglish banking question is answered from RBI and DICGC documents with numbered sources."></a>
+      <h3><a href="https://github.com/KaranDevda/banksaathi">BankSaathi</a></h3>
+      <p>Answers Indian banking questions in English, Hindi or Hinglish from official RBI and DICGC documents.</p>
+      <p><b>No valid source, no answer.</b> Citations are checked in code. Accuracy is not measured yet.</p>
+      <p><code>pgvector</code> <code>FastAPI</code> <code>bge-m3</code> <code>Next.js</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/Samjho"><img src="assets/projects/samjho.svg" width="100%" alt="Samjho: the sentence mera order 4521 abhi tak nahi aaya becomes intent order_status, order_id 4521, language hinglish."></a>
+      <h3><a href="https://github.com/KaranDevda/Samjho">Samjho</a></h3>
+      <p>A small language model, fine-tuned on a laptop, that turns a Hinglish sentence into an intent and its details.</p>
+      <p><b>0.892 intent F1</b> on 278 locked tests, against 0.783 before training and 0.868 for a simple baseline.</p>
+      <p><code>Qwen2.5</code> <code>LoRA</code> <code>MLX</code> <code>FastAPI</code></p>
+      <p><a href="https://huggingface.co/spaces/KaranDevda/samjho">Try it in your browser</a> (first version)</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KaranDevda/queue-cure"><img src="assets/projects/queue-cure.svg" width="100%" alt="Queue Cure: a clinic display shows the token being served and the waiting list updates live."></a>
+      <h3><a href="https://github.com/KaranDevda/queue-cure">Queue Cure</a></h3>
+      <p>A live clinic queue. Reception calls the next patient, and everyone sees their place and estimated wait.</p>
+      <p><b>No page refresh.</b> Every change is pushed to all open screens.</p>
+      <p><code>Flask-SocketIO</code> <code>React</code> <code>SQLite</code></p>
+    </td>
+  </tr>
+</table>
 
-**Build, test and run voice agents for customer support.** The model can ask to cancel an order, but the backend does it only after an identity check, an eligibility check and a clear yes.
+<img src="assets/divider.svg" width="100%" alt="">
 
-<a href="https://github.com/KaranDevda/Aura"><img src="assets/aura-demo.webp" width="100%" alt="Recorded AURA call. The customer asks about a late order in Hinglish, asks to cancel, confirms the phone digits and says yes. Only then is the order cancelled."></a>
+## Technology stack
 
-<sub>Screen recording at 2.5× speed, using the built-in offline demo and a generated caller voice.</sub>
-
-- **Interruption in two steps:** the agent pauses when it hears speech, then stops only if the words ask for the floor. A cough does not end the reply.
-- **Measured on one laptop:** silent 110 to 140 ms after an interruption (3 timed); the model's first token in 157 ms (median of 30 prompts).
-- **Tested:** 202 backend and 19 frontend tests. It runs locally and is not hosted yet.
-
-`Python` `FastAPI` `WebSockets` `React` `TypeScript` `SQLite` `Sarvam` `Moss`
-
-### [G1 Robot Voice](https://github.com/KaranDevda/g1robot-voice)
-
-**An offline voice assistant for a robot, in English and Hindi.** Say "Hey G1" once, keep talking, and talk over it when you want it to stop.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-g1-dark.svg">
-  <img src="assets/project-g1-light.svg" width="100%" alt="G1 Robot Voice pipeline: wake word, whisper.cpp speech to text, rules then a local Llama model, and streamed voice. Talking over the robot makes it stop and listen.">
-</picture>
-
-- **Fast enough to talk to:** median 0.75 to 0.8 s from your last word to its first sound in English, and about 1.2 s in Hindi, live on a MacBook.
-- **Rules before the model:** maths, time and robot facts get exact answers, and movement is refused unless it is on an approved list.
-- **Still open:** it has not run on the Raspberry Pi or ESP32 yet, and on laptop speakers it sometimes interrupts itself.
-
-`Python` `whisper.cpp` `llama.cpp` `Silero VAD` `openWakeWord` `Piper` `Kokoro` `WebSockets`
-
-### [CallSense](https://github.com/KaranDevda/CallSense)
-
-**Turns a finished support call into a summary, compliance flags and follow-up actions.** A person approves each action before it runs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-callsense-dark.svg">
-  <img src="assets/project-callsense-light.svg" width="100%" alt="CallSense pipeline: a transcript goes to agents that extract, check rules and summarise. A planner proposes actions, a person approves them, and only then does the CRM change.">
-</picture>
-
-- **Approval enforced in the tool server:** every write tool checks the approval again, so a faulty agent still cannot change the CRM.
-- **Evidence or nothing:** a compliance flag without a quote from the call is dropped.
-- **Status:** 97 tests pass in CI on synthetic calls. The accuracy evaluation has not been run yet.
-
-`Python` `LangGraph` `MCP` `FastAPI` `PostgreSQL` `Next.js`
-
-### [BankSaathi](https://github.com/KaranDevda/banksaathi)
-
-**Answers Indian banking questions in English, Hindi or Hinglish, with sources.** When the official documents do not cover a question, it says so.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-banksaathi-dark.svg">
-  <img src="assets/project-banksaathi-light.svg" width="100%" alt="BankSaathi flow: questions in English, Hindi or Hinglish go through hybrid search and reranking, and the answer cites official RBI and DICGC sources.">
-</picture>
-
-- **Hybrid retrieval:** vector and keyword search, rank fusion, then a cross-encoder picks the best five passages.
-- **Citations checked in code:** an answer without a valid source never reaches the user.
-- **Status:** built, with 22 unit tests passing in CI. The question set is waiting for human review, so there are no accuracy numbers yet.
-
-`Python` `FastAPI` `pgvector` `bge-m3` `Next.js`
-
-### [Samjho](https://github.com/KaranDevda/Samjho)
-
-**A 1.5B language model fine-tuned on a laptop to understand Hinglish callers.** It turns one sentence into an intent and the details software needs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-samjho-dark.svg">
-  <img src="assets/project-samjho-light.svg" width="100%" alt="Samjho example: the sentence mera order 4521 abhi tak nahi aaya becomes intent order_status, order_id 4521, language hinglish.">
-</picture>
-
-- **Result:** 0.892 intent macro-F1 on 278 locked test examples. The same model without training scored 0.783, and a TF-IDF baseline scored 0.868.
-- **What did not work is written down too:** more synthetic data left intent unchanged and made slot extraction worse.
-- **Try it:** [browser demo, first version](https://huggingface.co/spaces/KaranDevda/samjho) · [model](https://huggingface.co/KaranDevda/samjho-1.5b) · [dataset](https://huggingface.co/datasets/KaranDevda/samjho-intents)
-
-`Python` `MLX` `LoRA` `Qwen2.5` `llama.cpp` `FastAPI`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" width="100%" alt="">
-</picture>
-
-## Technical expertise
-
-**Used in my public projects**
-
-| Area | Technologies |
+| | Used in my public projects |
 |---|---|
-| Languages | Python, JavaScript, TypeScript, SQL, HTML, CSS |
-| Voice | Speech to text, text to speech, voice activity detection, wake words, barge-in |
-| Language models | RAG, prompt engineering, tool calling, LangGraph, MCP, LoRA fine-tuning, evaluation |
-| Backend | FastAPI, Flask, REST APIs, WebSockets, PostgreSQL, pgvector, SQLite, MongoDB |
-| Frontend | React, Next.js, Tailwind CSS |
-| Tools | Git, GitHub Actions, VS Code, pytest, Hugging Face |
+| <img src="assets/icons/ai.svg" height="40" alt="AI icons"> | **AI:** speech to text, text to speech, LLMs, RAG, conversational AI |
+| <img src="assets/icons/languages.svg" height="40" alt="Language icons"> | **Languages:** Python, JavaScript, TypeScript, HTML, CSS |
+| <img src="assets/icons/backend.svg" height="40" alt="Backend icons"> | **Backend:** FastAPI, Flask, PostgreSQL, SQLite, MongoDB |
+| <img src="assets/icons/frontend.svg" height="40" alt="Frontend icons"> | **Frontend:** React, Next.js, Tailwind CSS, Vite |
+| <img src="assets/icons/tools.svg" height="40" alt="Tool icons"> | **Tools:** Git, GitHub, GitHub Actions, VS Code |
 
-**Learning now:** Python asynchronous programming, streaming LLM inference, and running voice systems in production.
+**Explored, with no public project yet:** C++, C, and voice on Raspberry Pi.
 
-**Explored, with no public project yet:** C, C++, and voice on Raspberry Pi and ESP32 hardware.
+## Currently building
 
-## Currently exploring
+- **AURA:** testing the interruption rules on real calls, not only generated voices.
+- **G1 Robot Voice:** getting the offline pipeline ready for a Raspberry Pi 4.
+- **CallSense and BankSaathi:** running the evaluations, so accuracy can be stated and not guessed.
 
-- Low-latency voice architectures and real-time speech pipelines
-- Comparing speech-to-text and text-to-speech models on Hindi and Hinglish
-- Voice activity detection and interruptions that work on ordinary speakers
-- What a conversational system needs before real customers can rely on it
+## GitHub activity
 
-> Great AI systems aren't just intelligent. They have to be fast, reliable, natural and useful in the real world.
+<img src="assets/activity/skyline.svg" width="100%" alt="A 3D skyline of my GitHub contributions over the last year">
 
-## Let's connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
+  <img src="assets/activity/snake.svg" width="100%" alt="A snake moving through my contribution graph">
+</picture>
 
-If you are building voice agents or real-time AI, I would like to hear about it: [LinkedIn](https://www.linkedin.com/in/karandevda/) or [karandevda26014@gmail.com](mailto:karandevda26014@gmail.com).
+## Connect
+
+Building something with voice or real-time AI? [**Message me on LinkedIn**](https://www.linkedin.com/in/karandevda/) or write to [**karandevda26014@gmail.com**](mailto:karandevda26014@gmail.com).
+
+<img src="assets/footer.svg" width="100%" alt="Fast. Reliable. Natural. Useful. What an AI system has to be.">
