@@ -7,8 +7,8 @@ on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/snake.yml"
-      - ".github/scripts/activity.py"
+      - ".github/workflows/contribution-art.yml"
+      - ".github/scripts/**"
 
 permissions:
   contents: write # needed to publish the images to the "output" branch
@@ -24,23 +24,15 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Draw the contribution snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#7C3AED&color_dots=#EDF0F6,#A5F3FC,#93B8FF,#2563EB,#7C3AED
-            dist/snake-dark.svg?color_snake=#A78BFA&color_dots=#1C2433,#155E75,#1D4ED8,#3B82F6,#A78BFA
-
-      - name: Draw the 3D skyline
+      - name: Draw the contribution waveform
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 .github/scripts/activity.py "$GITHUB_REPOSITORY_OWNER" dist/skyline.svg
+        run: python3 .github/scripts/activity.py "$GITHUB_REPOSITORY_OWNER" dist
 
       - name: Check the images before publishing
         run: |
-          for f in snake snake-dark skyline; do
-            python3 -c "import sys, xml.dom.minidom as m; m.parse(sys.argv[1])" "dist/$f.svg"
+          for f in dist/*.svg; do
+            python3 -c "import sys, xml.dom.minidom as m; m.parse(sys.argv[1])" "$f"
           done
 
       - name: Publish to the output branch
